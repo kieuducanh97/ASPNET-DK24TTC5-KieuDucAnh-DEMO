@@ -1,0 +1,43 @@
+# 05/03/2026
+Nội dung công việc: Khảo sát đề tài và dựng khung hệ thống JobFinder.
+Về phân tích yêu cầu:
+Xác định hướng xây dựng website tuyển dụng trên nền tảng ASP.NET Core MVC, phục vụ hai nhóm người dùng chính là quản trị viên và người tìm việc.
+Phân tích các chức năng cốt lõi cần có cho phiên bản demo gồm: đăng nhập, xem danh sách việc làm, tìm kiếm theo từ khóa, xem chi tiết công việc và khởi tạo dữ liệu mẫu.
+Về thiết kế ban đầu:
+Tổ chức cấu trúc solution, project và các thư mục Models, Views, Controllers, Data, ViewModels theo mô hình MVC để thuận lợi cho việc phát triển tiếp theo.
+Lựa chọn SQLite làm cơ sở dữ liệu cục bộ cho môi trường demo nhằm giảm chi phí triển khai và thuận tiện khi đóng gói sản phẩm.
+
+# 14/03/2026
+Nội dung công việc: Xây dựng tầng dữ liệu và các mô hình nghiệp vụ chính.
+Về cơ sở dữ liệu:
+Thiết kế các thực thể chính như User và Job, đồng thời cấu hình DbContext để kết nối và thao tác với cơ sở dữ liệu SQLite thông qua Entity Framework Core.
+Xây dựng lớp DataInitializer để tự động tạo dữ liệu mẫu ban đầu, giúp hệ thống có sẵn tài khoản quản trị và danh sách công việc phục vụ quá trình kiểm thử, demo.
+Về xử lý dữ liệu:
+Chuẩn hóa các trường thông tin công việc như tên vị trí, công ty, địa điểm, mức lương, mô tả, yêu cầu và trách nhiệm công việc để thuận tiện cho việc hiển thị và tra cứu.
+
+# 24/03/2026
+Nội dung công việc: Hoàn thiện các chức năng backend cốt lõi.
+Về chức năng tài khoản:
+Xây dựng AccountController với chức năng đăng nhập, đăng xuất, kiểm tra hợp lệ dữ liệu đầu vào và xác thực người dùng bằng cookie authentication.
+Áp dụng cơ chế mã hóa mật khẩu bằng BCrypt cho tài khoản quản trị, bảo đảm dữ liệu đăng nhập không lưu dưới dạng thuần văn bản.
+Về chức năng nghiệp vụ:
+Xây dựng HomeController và JobController để hiển thị danh sách việc làm, lọc theo từ khóa tìm kiếm và xem thông tin chi tiết từng vị trí tuyển dụng.
+Hoàn thiện luồng xử lý khi không tìm thấy dữ liệu hoặc truy cập sai đường dẫn bằng các trang lỗi phù hợp.
+
+# 04/04/2026
+Nội dung công việc: Thiết kế và hoàn thiện giao diện người dùng.
+Về giao diện:
+Xây dựng các trang chính gồm Trang chủ, Đăng nhập và Chi tiết công việc bằng Razor View, liên kết dữ liệu từ controller sang view model để hiển thị rõ ràng, đúng nghiệp vụ.
+Thiết kế giao diện theo tông màu chuyên nghiệp, tập trung vào trải nghiệm tra cứu việc làm, đồng thời sử dụng Bootstrap kết hợp CSS tùy biến trong file site.css.
+Về trải nghiệm người dùng:
+Bổ sung khu vực banner, thanh tìm kiếm nổi bật, các thẻ thông tin công việc và bố cục chi tiết hai cột để tăng tính trực quan khi sử dụng.
+Điều chỉnh responsive cho các kích thước màn hình phổ biến, giúp hệ thống có thể trình bày ổn định trên máy tính và thiết bị di động.
+
+# 18/04/2026
+Nội dung công việc: Kiểm thử, đóng gói triển khai và cập nhật báo cáo đồ án.
+Về kiểm thử và hoàn thiện:
+Rà soát toàn bộ luồng đăng nhập, tìm kiếm, xem chi tiết việc làm, khởi tạo dữ liệu mẫu và kiểm tra tính ổn định của hệ thống trong môi trường demo.
+Tinh chỉnh lại nội dung dữ liệu seed, giao diện hiển thị và cách tổ chức mã nguồn để sản phẩm dễ trình bày và dễ bảo trì hơn.
+Về triển khai và tài liệu:
+Bổ sung cấu hình Dockerfile và render.yaml để chuẩn bị cho việc đóng gói, triển khai thử nghiệm trên môi trường hosting.
+Tổng hợp kết quả thực hiện vào báo cáo đồ án, cập nhật phần mô tả kiến trúc hệ thống, lựa chọn công nghệ, giao diện minh họa và định hướng phát triển trong tương lai.
